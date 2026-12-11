@@ -1,60 +1,69 @@
 # ECMAScript & JavaScript – Complete Learning Guide
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/JavaScript-ECMAScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ECMAScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript ECMAScript" />   \<img src="[https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge)" alt="Beginner to Advanced" />   \<img src="[https://img.shields.io/badge/ES6%2B-Modern%20JavaScript-blue?style=for-the-badge](https://img.shields.io/badge/ES6%2B-Modern%20JavaScript-blue?style=for-the-badge)" alt="ES6+" />   \<img src="[https://img.shields.io/badge/Status-Continuously%20Updated-orange?style=for-the-badge](https://img.shields.io/badge/Status-Continuously%20Updated-orange?style=for-the-badge)" alt="Continuously Updated" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-ECMAScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ECMAScript" />
+  <img src="https://img.shields.io/badge/Level-Beginner%20to%20Advanced-success?style=for-the-badge" alt="Beginner to Advanced" />
+  <img src="https://img.shields.io/badge/ES6%2B-Modern%20JavaScript-blue?style=for-the-badge" alt="ES6+" />
+  <img src="https://img.shields.io/badge/Status-Continuously%20Updated-orange?style=for-the-badge" alt="Continuously Updated" />
+</p>
 
-\<p align="center">   A comprehensive learning repository covering JavaScript fundamentals, ECMAScript specifications, modern ES6+ features, advanced concepts, browser APIs, practical examples, coding exercises, and real-world projects. \</p>
+<p align="center">
+  A comprehensive learning repository covering JavaScript fundamentals, ECMAScript specifications, modern ES6+ features, advanced concepts, browser APIs, practical examples, coding exercises, and real-world projects.
+</p>
 
 ---
 
 ## 📌 About This Repository
 
-Welcome to the **ECMAScript & JavaScript Learning Repository**!
+Welcome to the **ECMAScript & JavaScript Learning Repository!**
 
-This repository is created to build a strong foundation in JavaScript and understand the ECMAScript language from beginner to advanced level.
+This repository is created to provide a complete, structured, and practical learning path for JavaScript, starting from the fundamentals and progressing towards advanced concepts.
 
-It serves as a centralized learning resource containing detailed topic-wise notes, definitions, explanations, syntax, code examples, practical implementations, programming exercises, and mini-projects.
+It contains detailed topic-wise notes, definitions, explanations, syntax, code examples, practical implementations, programming exercises, and real-world projects.
 
-The learning journey starts with basic JavaScript concepts and gradually progresses towards advanced JavaScript, modern ECMAScript features, browser programming, asynchronous programming, and real-world application development.
+The primary objective is to understand JavaScript deeply, learn how it works internally, explore modern ECMAScript features, and develop strong programming skills.
 
 ### 🎯 Learning Objectives
 
 - Understand JavaScript and ECMAScript fundamentals.
-- Learn JavaScript syntax, variables, and data types.
-- Understand operators, expressions, and control flow.
-- Master functions, scope, hoisting, and closures.
-- Work with arrays, strings, and objects.
-- Understand the Document Object Model (DOM).
-- Learn the Browser Object Model (BOM).
-- Master modern ES6+ features.
+- Learn variables, data types, operators, and expressions.
+- Master conditional statements and loops.
+- Understand functions, scope, hoisting, and closures.
+- Work with strings, arrays, and objects.
+- Master DOM manipulation and browser events.
+- Understand the Browser Object Model (BOM).
+- Learn modern ES6+ features.
 - Understand prototypes and object-oriented programming.
-- Learn asynchronous JavaScript and the event loop.
-- Work with promises, async/await, and callbacks.
-- Understand JavaScript modules and built-in objects.
-- Learn browser APIs and Web APIs.
-- Practice through coding exercises and real-world projects.
+- Master asynchronous JavaScript.
+- Understand promises, async/await, and the event loop.
+- Work with JavaScript modules and built-in objects.
+- Explore browser APIs and Web APIs.
+- Understand JavaScript performance and security.
+- Solve practical programming problems.
+- Build real-world JavaScript applications.
 
 ---
 
 ## 🛠️ Technologies and Tools
 
-| Technology / Tool  | Purpose                           |
-| ------------------ | --------------------------------- |
-| JavaScript         | Main programming language         |
-| ECMAScript         | JavaScript language specification |
-| HTML5              | Web page structure                |
-| CSS3               | Web page styling                  |
-| Node.js            | JavaScript runtime                |
-| npm                | Package management                |
-| Visual Studio Code | Code editor                       |
-| Chrome DevTools    | Debugging and development         |
-| Git                | Version control                   |
-| GitHub             | Source code management            |
+| Technology / Tool | Purpose |
+|---|---|
+| JavaScript | Main programming language |
+| ECMAScript | JavaScript language specification |
+| HTML5 | Web page structure |
+| CSS3 | Web page styling |
+| Node.js | JavaScript runtime |
+| npm | Package management |
+| Visual Studio Code | Code editor |
+| Chrome DevTools | Debugging and development |
+| Git | Version control |
+| GitHub | Source code management |
 
 ---
 
 # 📚 Complete JavaScript & ECMAScript Learning Roadmap
 
-The following roadmap is organized into modules, progressing from fundamental concepts to advanced JavaScript development.
+The following modules are organized sequentially, from beginner to advanced level.
 
 ## 01. Introduction to JavaScript and ECMAScript
 
@@ -68,15 +77,14 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Features of JavaScript
 - Advantages and disadvantages
 - Client-side vs server-side JavaScript
-- Where JavaScript is used
-- JavaScript applications
+- Applications of JavaScript
 - JavaScript engines
 - V8 Engine
 - SpiderMonkey
 - JavaScriptCore
 - JavaScript runtime environment
 - JavaScript execution process
-- JavaScript compilation and interpretation
+- Compilation and interpretation
 - Just-In-Time (JIT) compilation
 - JavaScript execution context
 
@@ -86,11 +94,10 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Installing Visual Studio Code
 - Installing Node.js
 - Installing npm
-- Checking Node.js version
-- Checking npm version
+- Checking Node.js and npm versions
 - JavaScript in browsers
 - JavaScript in Node.js
-- Creating the first JavaScript file
+- Creating JavaScript files
 - Using the browser console
 - Using the Node.js terminal
 - Linking JavaScript with HTML
@@ -106,9 +113,9 @@ The following roadmap is organized into modules, progressing from fundamental co
 
 ## 03. JavaScript Fundamentals
 
-- Introduction to JavaScript syntax
+- JavaScript syntax
 - Statements and expressions
-- Comments in JavaScript
+- Comments
 - Single-line comments
 - Multi-line comments
 - Variables
@@ -150,7 +157,7 @@ The following roadmap is organized into modules, progressing from fundamental co
 
 ### Additional Concepts
 
-- Primitive vs non-primitive types
+- Primitive vs non-primitive data types
 - Dynamic typing
 - Static vs dynamic typing
 - typeof operator
@@ -175,10 +182,10 @@ The following roadmap is organized into modules, progressing from fundamental co
 
 - Addition (+)
 - Subtraction (-)
-- Multiplication (\*)
+- Multiplication (*)
 - Division (/)
 - Modulus (%)
-- Exponentiation (\*\*)
+- Exponentiation (**)
 - Increment (++)
 - Decrement (--)
 
@@ -187,10 +194,10 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Assignment (=)
 - Addition assignment (+=)
 - Subtraction assignment (-=)
-- Multiplication assignment (\*=)
+- Multiplication assignment (*=)
 - Division assignment (/=)
 - Modulus assignment (%=)
-- Exponentiation assignment (\*\*=)
+- Exponentiation assignment (**=)
 
 ### Comparison Operators
 
@@ -227,6 +234,7 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Grouping operator
 - Operator precedence
 - Operator associativity
+- Short-circuit evaluation
 
 ## 06. Control Flow Statements
 
@@ -243,7 +251,6 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Ternary operator
 - Nested conditions
 - Truthy and falsy conditions
-- Short-circuit evaluation
 - Fall-through behavior in switch
 
 ## 07. Loops and Iterations
@@ -284,11 +291,9 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Function arguments
 - Return statement
 - Default return value
-- Function return types at runtime
 
 ### Function Parameters
 
-- Required arguments
 - Default parameters
 - Rest parameters
 - Arguments object
@@ -304,8 +309,6 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Impure functions
 - Recursive functions
 - Nested functions
-- Anonymous callbacks
-- Function expressions vs declarations
 - Arrow functions vs regular functions
 - Lexical this
 - Function borrowing
@@ -315,7 +318,6 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Function currying
 - Function composition
 - Memoization
-- Immediately invoked functions
 - Generator functions
 - Async functions
 
@@ -396,7 +398,6 @@ The following roadmap is organized into modules, progressing from fundamental co
 - endsWith()
 - slice()
 - substring()
-- substr()
 - toUpperCase()
 - toLowerCase()
 - trim()
@@ -656,7 +657,6 @@ The following roadmap is organized into modules, progressing from fundamental co
 - Event object
 - Event target
 - Current target
-- Event types
 - Mouse events
 - Keyboard events
 - Form events
@@ -769,7 +769,7 @@ The following roadmap is organized into modules, progressing from fundamental co
 - ES2025
 - ES2026
 
-Study the important language features introduced in each version and their browser and runtime compatibility.
+Study the language features introduced in each version, their specifications, and browser/runtime compatibility. Distinguish standardized features from proposals.
 
 ## 17. Advanced Functions and Functional Programming
 
@@ -828,7 +828,6 @@ Study the important language features introduced in each version and their brows
 - super keyword
 - Method overriding
 - Private fields
-- Protected patterns
 - Static members
 - Composition
 - Mixins
@@ -839,7 +838,7 @@ Study the important language features introduced in each version and their brows
 
 - Introduction to prototypes
 - Prototype property
-- **proto**
+- __proto__
 - Object.getPrototypeOf()
 - Object.setPrototypeOf()
 - Prototype chain
@@ -875,7 +874,7 @@ Study the important language features introduced in each version and their brows
 - Promise.allSettled()
 - Promise.race()
 - Promise.any()
-- async functions
+- Async functions
 - await keyword
 - Async/await
 - Error handling with async/await
@@ -904,10 +903,10 @@ Study the important language features introduced in each version and their brows
 - setTimeout()
 - setInterval()
 - Promise callbacks
-- QueueMicrotask()
+- queueMicrotask()
 - MutationObserver
 - Rendering cycle
-- RequestAnimationFrame()
+- requestAnimationFrame()
 - Execution order
 - Event loop in browsers
 - Event loop in Node.js
@@ -920,8 +919,6 @@ Study the important language features introduced in each version and their brows
 - Type errors
 - Range errors
 - URI errors
-- Eval errors
-- Runtime errors
 - Error objects
 - try block
 - catch block
@@ -1098,9 +1095,8 @@ Study the important language features introduced in each version and their brows
 - Custom iterators
 - Built-in iterables
 - Generator functions
-- Generator expressions
 - yield keyword
-- yield\* operator
+- yield* operator
 - Generator return values
 - Generator delegation
 - Async generators
@@ -1226,7 +1222,6 @@ Study the important language features introduced in each version and their brows
 - Object sealing
 - Object freezing
 - Strict mode
-- Tail call optimization concepts
 - Tagged template literals
 - Internationalization API
 - Intl.NumberFormat
@@ -1330,7 +1325,7 @@ Study the important language features introduced in each version and their brows
 
 ## 36. Practical JavaScript Programs
 
-This section contains hands-on programs to strengthen programming fundamentals.
+This module contains hands-on programs to strengthen programming fundamentals.
 
 ### Number Programs
 
@@ -1430,23 +1425,23 @@ Practice coding problems based on individual concepts.
 
 Build practical applications using the concepts learned throughout the roadmap.
 
-| No. | Project                   | Concepts                         |
-| --- | ------------------------- | -------------------------------- |
-| 01  | Calculator                | Variables, operators, functions  |
-| 02  | Digital Clock             | Date, DOM, timers                |
-| 03  | Todo Application          | Arrays, objects, DOM             |
-| 04  | Form Validation           | DOM events, conditions, regex    |
-| 05  | Quiz Application          | Arrays, objects, functions       |
-| 06  | Expense Tracker           | CRUD, objects, localStorage      |
-| 07  | Weather Application       | Fetch API, promises, async/await |
-| 08  | Notes Application         | DOM, localStorage, CRUD          |
-| 09  | Password Generator        | Strings, arrays, random values   |
-| 10  | Image Gallery             | DOM, events, arrays              |
-| 11  | Stopwatch                 | Timers, DOM manipulation         |
-| 12  | Shopping Cart             | Objects, arrays, array methods   |
-| 13  | Movie Search Application  | API integration, async/await     |
-| 14  | Pagination System         | Arrays, DOM, event handling      |
-| 15  | Task Management Dashboard | ES6+, DOM, storage, modules      |
+| No. | Project | Concepts Covered |
+|---|---|---|
+| 01 | Calculator | Variables, operators, functions |
+| 02 | Digital Clock | Date, DOM, timers |
+| 03 | Todo Application | Arrays, objects, DOM |
+| 04 | Form Validation | DOM events, conditions, regex |
+| 05 | Quiz Application | Arrays, objects, functions |
+| 06 | Expense Tracker | CRUD, objects, localStorage |
+| 07 | Weather Application | Fetch API, promises, async/await |
+| 08 | Notes Application | DOM, localStorage, CRUD |
+| 09 | Password Generator | Strings, arrays, random values |
+| 10 | Image Gallery | DOM, events, arrays |
+| 11 | Stopwatch | Timers, DOM manipulation |
+| 12 | Shopping Cart | Objects, arrays, array methods |
+| 13 | Movie Search Application | API integration, async/await |
+| 14 | Pagination System | Arrays, DOM, event handling |
+| 15 | Task Management Dashboard | ES6+, DOM, storage, modules |
 
 ---
 
@@ -1506,7 +1501,7 @@ ecmascript-learning/
 
 Every topic should have its own Markdown documentation and practical JavaScript examples.
 
-Recommended structure:
+### Recommended Folder Structure
 
 ```text
 03-JavaScript-Fundamentals/
@@ -1524,11 +1519,11 @@ Recommended structure:
     └── constants.js
 ```
 
-### Each topic should cover:
+### Each Topic Should Cover
 
 1. Introduction
 2. Definition
-3. Explanation
+3. Detailed explanation
 4. Syntax
 5. Important concepts
 6. Types or variations
@@ -1545,44 +1540,44 @@ Recommended structure:
 
 Use this checklist to track your learning journey.
 
-- [ ] 01\. Introduction to JavaScript and ECMAScript
-- [ ] 02\. Environment Setup and Development Tools
-- [ ] 03\. JavaScript Fundamentals
-- [ ] 04\. Data Types
-- [ ] 05\. Operators
-- [ ] 06\. Control Flow Statements
-- [ ] 07\. Loops and Iterations
-- [ ] 08\. Functions
-- [ ] 09\. Scope, Hoisting, and Execution Context
-- [ ] 10\. Strings
-- [ ] 11\. Arrays
-- [ ] 12\. Objects
-- [ ] 13\. DOM
-- [ ] 14\. DOM Events
-- [ ] 15\. BOM
-- [ ] 16\. Modern JavaScript and ES6+ Features
-- [ ] 17\. Advanced Functions and Functional Programming
-- [ ] 18\. Object-Oriented Programming
-- [ ] 19\. Prototypes and Prototype Chain
-- [ ] 20\. Asynchronous JavaScript
-- [ ] 21\. Event Loop and Runtime
-- [ ] 22\. Error Handling and Debugging
-- [ ] 23\. JavaScript Modules
-- [ ] 24\. JSON and Data Handling
-- [ ] 25\. Built-in JavaScript Objects
-- [ ] 26\. Collections
-- [ ] 27\. Iterators and Generators
-- [ ] 28\. Memory Management
-- [ ] 29\. Browser APIs and Web APIs
-- [ ] 30\. Regular Expressions
-- [ ] 31\. Advanced ECMAScript Concepts
-- [ ] 32\. Design Patterns
-- [ ] 33\. Performance Optimization
-- [ ] 34\. JavaScript Security
-- [ ] 35\. Testing JavaScript Applications
-- [ ] 36\. Practical Programs
-- [ ] 37\. Coding Exercises
-- [ ] 38\. Mini Projects
+- [ ] 01. Introduction to JavaScript and ECMAScript
+- [ ] 02. Environment Setup and Development Tools
+- [ ] 03. JavaScript Fundamentals
+- [ ] 04. Data Types
+- [ ] 05. Operators
+- [ ] 06. Control Flow Statements
+- [ ] 07. Loops and Iterations
+- [ ] 08. Functions
+- [ ] 09. Scope, Hoisting, and Execution Context
+- [ ] 10. Strings
+- [ ] 11. Arrays
+- [ ] 12. Objects
+- [ ] 13. DOM
+- [ ] 14. DOM Events
+- [ ] 15. BOM
+- [ ] 16. Modern JavaScript and ES6+ Features
+- [ ] 17. Advanced Functions and Functional Programming
+- [ ] 18. Object-Oriented Programming
+- [ ] 19. Prototypes and Prototype Chain
+- [ ] 20. Asynchronous JavaScript
+- [ ] 21. Event Loop and Runtime
+- [ ] 22. Error Handling and Debugging
+- [ ] 23. JavaScript Modules
+- [ ] 24. JSON and Data Handling
+- [ ] 25. Built-in JavaScript Objects
+- [ ] 26. Collections
+- [ ] 27. Iterators and Generators
+- [ ] 28. Memory Management
+- [ ] 29. Browser APIs and Web APIs
+- [ ] 30. Regular Expressions
+- [ ] 31. Advanced ECMAScript Concepts
+- [ ] 32. Design Patterns
+- [ ] 33. Performance Optimization
+- [ ] 34. JavaScript Security
+- [ ] 35. Testing JavaScript Applications
+- [ ] 36. Practical Programs
+- [ ] 37. Coding Exercises
+- [ ] 38. Mini Projects
 
 ---
 
@@ -1641,17 +1636,17 @@ Create an HTML file and connect your JavaScript file:
 
 # 📖 Recommended Learning Resources
 
-| Resource                                                                                      | Description                             |
-| --------------------------------------------------------------------------------------------- | --------------------------------------- |
-| [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)         | Comprehensive JavaScript guide          |
-| [MDN JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) | JavaScript language reference           |
-| [ECMAScript Specifications](https://tc39.es/ecma262/)                                         | Official ECMAScript specification       |
-| [ECMAScript Proposals](https://github.com/tc39/proposals)                                     | Current and upcoming language proposals |
-| [JavaScript.info](https://javascript.info/)                                                   | Detailed JavaScript tutorials           |
-| [Node.js Documentation](https://nodejs.org/docs/latest/api/)                                  | Official Node.js documentation          |
-| [Chrome DevTools](https://developer.chrome.com/docs/devtools/)                                | Debugging and browser development       |
-| [Can I Use](https://caniuse.com/)                                                             | Browser feature compatibility           |
-| [JavaScript Playground](https://developer.mozilla.org/en-US/play)                             | Experiment with JavaScript              |
+| Resource | Description |
+|---|---|
+| [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) | Comprehensive JavaScript guide |
+| [MDN JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) | JavaScript language reference |
+| [ECMAScript Specification](https://tc39.es/ecma262/) | Official ECMAScript specification |
+| [TC39 Proposals](https://github.com/tc39/proposals) | Current and upcoming language proposals |
+| [JavaScript.info](https://javascript.info/) | Detailed JavaScript tutorials |
+| [Node.js Documentation](https://nodejs.org/docs/latest/api/) | Official Node.js documentation |
+| [Chrome DevTools](https://developer.chrome.com/docs/devtools/) | Debugging and browser development |
+| [Can I Use](https://caniuse.com/) | Browser feature compatibility |
+| [MDN Playground](https://developer.mozilla.org/en-US/play) | Experiment with JavaScript |
 
 ---
 
@@ -1668,7 +1663,7 @@ Suggestions, corrections, and improvements are welcome.
 # 📌 Learning Guidelines
 
 1. Follow the modules in sequential order.
-2. Understand the theoretical concepts before writing code.
+2. Understand theoretical concepts before writing code.
 3. Practice each concept with multiple examples.
 4. Write code independently rather than only copying examples.
 5. Understand how JavaScript works internally.
@@ -1686,12 +1681,14 @@ Suggestions, corrections, and improvements are welcome.
 
 Build a strong foundation in JavaScript and ECMAScript, understand how JavaScript works internally, master modern ES6+ features, and develop scalable, maintainable, and efficient web applications.
 
-**Learn → Understand → Practice → Implement → Build**
+<p align="center">
+  <b>Learn → Understand → Practice → Implement → Build</b>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Happy Learning! 🚀\</b>
-&#x20; \<br/>
-&#x20; \<i>Master JavaScript one concept at a time.\</i>
-\</p>
+<p align="center">
+  <b>Happy Learning! 🚀</b>
+  <br/>
+  <i>Master JavaScript one concept at a time.</i>
+</p>
